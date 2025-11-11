@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Justice – Legal Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Custom Colors -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#b48b5a",
+              dark: "#1c1c1c",
+            },
+            fontFamily: {
+              serif: ["Merriweather", "serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-serif text-gray-800">
+    <!-- Navbar -->
+    <nav class="relative bg-white shadow-sm">
+      <div class="flex justify-between items-center py-4 px-6 md:px-16">
+        <!-- Logo -->
+        <div class="flex items-center gap-[35px]">
+          <div class="w-28">
+            <img src="images/Group 2.png" alt="Justice Logo" />
+          </div>
+        </div>
+
+        <!-- Desktop Nav Links -->
+        <ul class="hidden md:flex items-center gap-8 text-sm text-gray-700">
+          <li><a href="#" class="hover:text-primary">Home</a></li>
+          <li><a href="#" class="hover:text-primary">Services ></a></li>
+          <li><a href="#" class="hover:text-primary">Cases ></a></li>
+          <li><a href="#" class="hover:text-primary">Blog ></a></li>
+          <li><a href="#" class="hover:text-primary">Contact Us ></a></li>
+        </ul>
+
+        <!-- Free Consultation Button (Desktop) -->
+        <button
+          class="hidden md:block bg-primary text-white px-5 py-2 rounded-md font-medium hover:opacity-90"
+        >
+          Free Consultation
+        </button>
+
+        <!-- Hamburger Icon (Mobile) -->
+        <button
+          id="menu-btn"
+          class="md:hidden flex flex-col justify-center items-center space-y-1"
+        >
+          <span class="w-6 h-0.5 bg-gray-700"></span>
+          <span class="w-6 h-0.5 bg-gray-700"></span>
+          <span class="w-6 h-0.5 bg-gray-700"></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden flex flex-col items-center bg-white border-t border-gray-200 md:hidden transition-all duration-300 ease-in-out"
+      >
+        <ul class="flex flex-col items-center gap-4 py-4 text-gray-700">
+          <li><a href="#" class="hover:text-primary">Home</a></li>
+          <li><a href="#" class="hover:text-primary">Services ></a></li>
+          <li><a href="#" class="hover:text-primary">Cases ></a></li>
+          <li><a href="#" class="hover:text-primary">Blog ></a></li>
+          <li><a href="#" class="hover:text-primary">Contact Us ></a></li>
+        </ul>
+        <button
+          class="bg-primary text-white px-5 py-2 mb-4 rounded-md font-medium hover:opacity-90"
+        >
+          Free Consultation
+        </button>
+      </div>
+    </nav>
+
+    <!--------------- Hero Section ------------>
+    <section
+      class="relative flex flex-col h-[calc(100vh-72px)] justify-center items-center text-center text-white pt-24 md:py-36 px-6"
+      style="
+        background-image: url('images/law.jpg');
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+      <div class="relative z-10 max-w-2xl">
+        <h1 class="text-3xl md:text-5xl font-serif font-bold mb-4">
+          We Provide Effective <br />
+          Legal Solutions
+        </h1>
+        <p class="text-gray-200 mb-8">
+          There are many variations of passages of Lorem Ipsum available, but
+          the majority have suffered alteration in some form, by injected
+          humour.
+        </p>
+
+        <!-- Search Box -->
+        <div class="flex flex-col sm:flex-row justify-center w-full sm:w-auto">
+          <input
+            type="text"
+            placeholder="Search your services"
+            class="w-full sm:w-80 px-4 py-3 rounded-t-md sm:rounded-l-md sm:rounded-t-none focus:outline-none text-gray-800"
+          />
+          <button
+            class="bg-primary text-white px-6 py-3 rounded-b-md sm:rounded-r-md sm:rounded-b-none font-medium hover:opacity-90"
+          >
+            Search
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!------------- Area section  --------->
+
+    <section class="mt-20 px-6 md:px-16">
+      <div class="area_titles flex flex-col justify-center items-center">
+        <h1 class="text-3xl text-center font-bold">The Legal Practice Area</h1>
+        <p class="text-center md:w-1/2 mt-2">
+          There are many variations of passages of Lorem Ipsum available, but
+          the majority have suffered alteration in some form, by injected
+          humour.
+        </p>
+      </div>
+      <div
+        class="area_cards grid grid-cols-1 gap-5 md:gap-0 md:grid-cols-3 mt-20"
+      >
+        <div
+          class="card1 p-5 shadow-md md:shadow-none md:border-r md:border-b flex flex-col items-center justify-center text-center"
+        >
+          <div class="card_icons">
+            <img src="images/card1.png" alt="" />
+          </div>
+          <div class="text-center">
+            <h2 class="text-2xl my-2 font-bold">Business Law</h2>
+            <p>
+              There are many variations of passages of Lorem Ipsum available,
+              but the majority have suffered alteration in some form, by
+              injected humour.
+            </p>
+          </div>
+          <div class="card_arrow">
+            <img src="images/icons1.png" alt="" />
+          </div>
+        </div>
+        <div
+          class="card2 p-5 md:border-l md:border-r md:border-b shadow-md md:shadow-none flex flex-col items-center justify-center text-center"
+        >
+          <div class="card_icons">
+            <img src="images/card1.png" alt="" />
+          </div>
+          <div class="text-center">
+            <h2 class="text-2xl my-2 font-bold">Business Law</h2>
+            <p>
+              There are many variations of passages of Lorem Ipsum available,
+              but the majority have suffered alteration in some form, by
+              injected humour.
+            </p>
+          </div>
+          <div class="card_arrow">
+            <img src="images/icons1.png" alt="" />
+          </div>
+        </div>
+        <div
+          class="card3 p-5 md:border-l md:border-b shadow-md md:shadow-none flex flex-col items-center justify-center text-center"
+        >
+          <div class="card_icons">
+            <img src="images/card1.png" alt="" />
+          </div>
+          <div class="text-center">
+            <h2 class="text-2xl my-2 font-bold">Business Law</h2>
+            <p>
+              There are many variations of passages of Lorem Ipsum available,
+              but the majority have suffered alteration in some form, by
+              injected humour.
+            </p>
+          </div>
+          <div class="card_arrow">
+            <img src="images/icons1.png" alt="" />
+          </div>
+        </div>
+        <div
+          class="card4 p-5 md:border-t md:border-r shadow-md md:shadow-none flex flex-col items-center justify-center text-center"
+        >
+          <div class="card_icons">
+            <img src="images/card1.png" alt="" />
+          </div>
+          <div class="text-center">
+            <h2 class="text-2xl my-2 font-bold">Business Law</h2>
+            <p>
+              There are many variations of passages of Lorem Ipsum available,
+              but the majority have suffered alteration in some form, by
+              injected humour.
+            </p>
+          </div>
+          <div class="card_arrow">
+            <img src="images/icons1.png" alt="" />
+          </div>
+        </div>
+        <div
+          class="card5 p-5 md:border-t md:border-r shadow-md md:shadow-none md:border-l flex flex-col items-center justify-center text-center"
+        >
+          <div class="card_icons">
+            <img src="images/card1.png" alt="" />
+          </div>
+          <div class="text-center">
+            <h2 class="text-2xl my-2 font-bold">Business Law</h2>
+            <p>
+              There are many variations of passages of Lorem Ipsum available,
+              but the majority have suffered alteration in some form, by
+              injected humour.
+            </p>
+          </div>
+          <div class="card_arrow">
+            <img src="images/icons1.png" alt="" />
+          </div>
+        </div>
+        <div
+          class="card6 p-5 md:border-l md:border-t shadow-md md:shadow-none flex flex-col items-center justify-center text-center"
+        >
+          <div class="card_icons">
+            <img src="images/card1.png" alt="" />
+          </div>
+          <div class="text-center">
+            <h2 class="text-2xl my-2 font-bold">Business Law</h2>
+            <p>
+              There are many variations of passages of Lorem Ipsum available,
+              but the majority have suffered alteration in some form, by
+              injected humour.
+            </p>
+          </div>
+          <div class="card_arrow">
+            <img src="images/icons1.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!------------------ Review Section ------------- -->
+
+    <section class="py-16">
+      <!-- Title -->
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-bold">What Our Clients Say</h2>
+        <p class="text-gray-600 mt-3 max-w-2xl mx-auto">
+          Hear from our satisfied clients who trusted us for their legal needs.
+        </p>
+      </div>
+
+      <!-- Slider Wrapper -->
+      <div class="relative w-full max-w-6xl mx-auto overflow-hidden rounded-xl">
+        <!-- Slides Container -->
+        <div
+          id="slider"
+          class="flex transition-transform duration-700 ease-in-out"
+        >
+          <!-- Slide 1 -->
+          <div
+            class="relative min-w-full h-[420px] flex flex-col items-center justify-center text-white text-center bg-cover bg-center"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1470&q=80');
+            "
+          >
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10 flex flex-col items-center px-6">
+              <img
+                src="https://i.ibb.co/3fJ9QJ3/user1.jpg"
+                alt="User"
+                class="w-20 h-20 rounded-full border-4 border-white mb-4"
+              />
+              <h3 class="text-xl font-semibold mb-2">Sarah Johnson</h3>
+              <p class="max-w-xl text-gray-200 italic">
+                “Justice Law Firm helped me win my case with professionalism and
+                care. Highly recommended for anyone seeking true legal
+                expertise.”
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="relative min-w-full h-[420px] flex flex-col items-center justify-center text-white text-center bg-cover bg-center"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1521790361256-6622c3797f6b?auto=format&fit=crop&w=1470&q=80');
+            "
+          >
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10 flex flex-col items-center px-6">
+              <img
+                src="https://i.ibb.co/7yz8dVJ/user2.jpg"
+                alt="User"
+                class="w-20 h-20 rounded-full border-4 border-white mb-4"
+              />
+              <h3 class="text-xl font-semibold mb-2">Michael Carter</h3>
+              <p class="max-w-xl text-gray-200 italic">
+                “They provided excellent service and kept me informed throughout
+                the whole process. I couldn’t be more grateful.”
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div
+            class="relative min-w-full h-[420px] flex flex-col items-center justify-center text-white text-center bg-cover bg-center"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1502920917128-1aa500764b43?auto=format&fit=crop&w=1470&q=80');
+            "
+          >
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10 flex flex-col items-center px-6">
+              <img
+                src="https://i.ibb.co/MR7kqZ1/user3.jpg"
+                alt="User"
+                class="w-20 h-20 rounded-full border-4 border-white mb-4"
+              />
+              <h3 class="text-xl font-semibold mb-2">Emily Davis</h3>
+              <p class="max-w-xl text-gray-200 italic">
+                “Professional, responsive, and effective — exactly what I needed
+                for my legal situation. Highly trusted team.”
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Arrows -->
+        <button
+          id="prev"
+          class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white text-gray-800 p-2 rounded-full shadow-md transition"
+        >
+          &#8592;
+        </button>
+        <button
+          id="next"
+          class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white text-gray-800 p-2 rounded-full shadow-md transition"
+        >
+          &#8594;
+        </button>
+      </div>
+    </section>
+
+    <!------------------- FAQ Section ------------ -->
+
+    <section class="py-16">
+      <div
+        class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center px-6 md:px-10"
+      >
+        <!-- Left: FAQs -->
+        <div>
+          <h2 class="text-3xl font-bold mb-6">Frequently Asked Questions</h2>
+          <p class="text-gray-600 mb-8">
+            Have questions? We’re here to help. Find answers to the most common
+            queries below.
+          </p>
+
+          <div class="space-y-4">
+            <!-- FAQ Item 1 -->
+            <div class="bg-gray-100 rounded-md p-4">
+              <button
+                class="flex justify-between items-center w-full text-left font-medium text-lg text-gray-800 faq-toggle"
+              >
+                <span>What types of legal services do you provide?</span>
+                <span class="text-primary text-2xl font-bold">+</span>
+              </button>
+              <div class="faq-answer hidden mt-3 text-gray-600">
+                We offer a full range of legal services, including criminal
+                defense, civil litigation, corporate law, and family law
+                consultations.
+              </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="bg-gray-100 rounded-md p-4">
+              <button
+                class="flex justify-between items-center w-full text-left font-medium text-lg text-gray-800 faq-toggle"
+              >
+                <span>How can I schedule a consultation?</span>
+                <span class="text-primary text-2xl font-bold">+</span>
+              </button>
+              <div class="faq-answer hidden mt-3 text-gray-600">
+                You can easily schedule a free consultation through our
+                website’s contact form or by calling our office directly.
+              </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="bg-gray-100 rounded-md p-4">
+              <button
+                class="flex justify-between items-center w-full text-left font-medium text-lg text-gray-800 faq-toggle"
+              >
+                <span>Do you handle international cases?</span>
+                <span class="text-primary text-2xl font-bold">+</span>
+              </button>
+              <div class="faq-answer hidden mt-3 text-gray-600">
+                Yes, our experienced legal team works with clients globally on
+                corporate, immigration, and international trade matters.
+              </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="bg-gray-100 rounded-md p-4">
+              <button
+                class="flex justify-between items-center w-full text-left font-medium text-lg text-gray-800 faq-toggle"
+              >
+                <span>Are your consultation sessions confidential?</span>
+                <span class="text-primary text-2xl font-bold">+</span>
+              </button>
+              <div class="faq-answer hidden mt-3 text-gray-600">
+                Absolutely. All consultations and client details are 100%
+                confidential under professional legal standards.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Image Placeholder -->
+        <div class="flex justify-center">
+          <img
+            src="images/faq.png"
+            alt="FAQ Illustration"
+            class="object-cover"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!---------------- Contact Us Section ---------------->
+
+    <!-- Contact Us Section -->
+    <section class="py-16">
+      <div class="px-6 md:px-16">
+        <!-- Section Title -->
+        <div class="text-center mb-10">
+          <h2 class="text-3xl font-bold">Contact Us</h2>
+          <p class="text-gray-600 mt-3 max-w-2xl mx-auto">
+            Have questions or need legal assistance? Reach out to us through any
+            of the channels below.
+          </p>
+        </div>
+
+        <!-- Two Column Layout -->
+        <div class="flex flex-col w-full md:flex-row gap-10 items-center">
+          <!-- Left: Info Cards -->
+          <div
+            class="bg-gray-50 rounded-md md:w-1/2 grid gap-5 md:gap-0 grid-cols-1 sm:grid-cols-2"
+          >
+            <!-- Card 1: Address -->
+            <div
+              class="p-[35px] shadow-md md:shadow-none md:border-r md:border-b flex flex-col items-center text-center"
+            >
+              <div class="mb-3">
+                <img
+                  src="images/location.png"
+                  alt="Address Icon"
+                  class="w-12 h-12"
+                />
+              </div>
+              <h3 class="font-bold text-lg mb-2">Address</h3>
+              <p class="text-gray-700 text-sm">
+                A108 Adam Street, <br />
+                New York, NY 535022
+              </p>
+            </div>
+
+            <!-- Card 2: Call Us -->
+            <div
+              class="p-[35px] shadow-md md:shadow-none md:border-l md:border-b flex flex-col items-center text-center"
+            >
+              <div class="mb-3">
+                <img
+                  src="images/location.png"
+                  alt="Phone Icon"
+                  class="w-12 h-12"
+                />
+              </div>
+              <h3 class="font-bold text-lg mb-2">Call Us</h3>
+              <p class="text-gray-700 text-sm">+123 456 7890</p>
+              <p class="text-gray-700 text-sm">+123 456 7890</p>
+            </div>
+
+            <!-- Card 3: Email Us -->
+            <div
+              class="p-[35px] shadow-md md:shadow-none md:border-t md:border-r flex flex-col items-center text-center"
+            >
+              <div class="mb-3">
+                <img
+                  src="images/location.png"
+                  alt="Email Icon"
+                  class="w-12 h-12"
+                />
+              </div>
+              <h3 class="font-bold text-lg mb-2">Email Us</h3>
+              <p class="text-gray-700 text-sm">info@justice.com</p>
+              <p class="text-gray-700 text-sm">info@justice.com</p>
+            </div>
+
+            <!-- Card 4: Working Hours -->
+            <div
+              class="p-[35px] shadow-md md:shadow-none md:border-t md:border-l flex flex-col items-center text-center"
+            >
+              <div class="mb-3">
+                <img
+                  src="images/location.png"
+                  alt="Clock Icon"
+                  class="w-12 h-12"
+                />
+              </div>
+              <h3 class="font-bold text-lg mb-2">Working Hours</h3>
+              <p class="text-gray-700 text-sm">Mon – Fri: 9:00 AM – 6:00 PM</p>
+              <p class="text-gray-700 text-sm">Mon – Fri: 9:00 AM – 6:00 PM</p>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="md:w-1/2">
+            <form class="space-y-4 w-full bg-white p-6">
+              <div>
+                <input
+                  type="text"
+                  id="name"
+                  placeholder="Enter your name"
+                  class="w-full p-3 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+
+              <div>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Enter your email"
+                  class="w-full bg-gray-50 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+
+              <div>
+                <input
+                  type="text"
+                  id="subject"
+                  placeholder="Enter subject"
+                  class="w-full p-3 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+
+              <div>
+                <textarea
+                  id="message"
+                  rows="5"
+                  placeholder="Write your message..."
+                  class="w-full p-3 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-primary"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="bg-primary text-white px-6 py-3 rounded-md font-medium hover:opacity-90"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!----------------- Footer Section -------------------- -->
+
+    <!-- Footer Section -->
+    <footer class="bg-dark text-white py-16 px-6 md:px-16">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-10">
+        <!-- Column 1: Logo + Description -->
+        <div class="space-y-4">
+          <div class="w-32">
+            <img src="images/Group 2.png" alt="Justice Logo" />
+          </div>
+          <p class="text-gray-400">
+            Justice is a trusted law firm providing professional legal solutions
+            for businesses and individuals.
+          </p>
+        </div>
+
+        <!-- Column 2: Useful Links -->
+        <div>
+          <h3 class="text-lg font-bold mb-4">Useful Links</h3>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#" class="hover:text-primary">Home</a></li>
+            <li><a href="#" class="hover:text-primary">Services</a></li>
+            <li><a href="#" class="hover:text-primary">Cases</a></li>
+            <li><a href="#" class="hover:text-primary">Blog</a></li>
+            <li><a href="#" class="hover:text-primary">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Now -->
+        <div>
+          <h3 class="text-lg font-bold mb-4">Contact Now</h3>
+          <ul class="space-y-2 text-gray-400">
+            <li>123 Justice St, Legal City, Country</li>
+            <li>+123 456 7890</li>
+            <li>info@justice.com</li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Subscribe -->
+        <div class="space-y-4">
+          <h3 class="text-lg font-bold mb-2">Subscribe</h3>
+          <p class="text-gray-400">
+            Get the latest updates and news from our law firm.
+          </p>
+          <form class="flex flex-col sm:flex-row gap-2">
+            <input
+              type="email"
+              placeholder="Your email"
+              class="w-full p-3 rounded-md md:rounded-r-none border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary text-gray-800"
+            />
+            <button
+              type="submit"
+              class="bg-primary md:-ml-2 text-white px-5 py-3 rounded-md md:rounded-l-none font-medium hover:opacity-90"
+            >
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // <!-- JS for Mobile Menu -->
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+        mobileMenu.classList.toggle("flex");
+      });
+
+      // <!-- JS Slider Functionality -->
+
+      const slider = document.getElementById("slider");
+      const slides = slider.children;
+      const totalSlides = slides.length;
+      let index = 0;
+
+      document.getElementById("next").addEventListener("click", () => {
+        index = (index + 1) % totalSlides;
+        slider.style.transform = `translateX(-${index * 100}%)`;
+      });
+
+      document.getElementById("prev").addEventListener("click", () => {
+        index = (index - 1 + totalSlides) % totalSlides;
+        slider.style.transform = `translateX(-${index * 100}%)`;
+      });
+
+      // <!-- JS for Expand/Collapse -->
+
+      const toggles = document.querySelectorAll(".faq-toggle");
+      toggles.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const answer = btn.nextElementSibling;
+          const icon = btn.querySelector("span:last-child");
+
+          answer.classList.toggle("hidden");
+          icon.textContent = answer.classList.contains("hidden") ? "+" : "−";
+        });
+      });
+    </script>
+  </body>
+</html>
